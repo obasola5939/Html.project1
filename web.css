@@ -1,0 +1,9 @@
+.About{
+    position: relative;
+}
+
+.name{
+    position: absolute;
+    right: 50px;
+    
+}
